@@ -1,0 +1,1564 @@
+[
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047042-e1774392417496.jpg",
+        "alt": "キリン一番搾り",
+        "tags": [
+            "人気"
+        ],
+        "tags_en": [
+            "Popular"
+        ],
+        "name": "キリン一番搾り（生ビール）",
+        "name_en": "Kirin Ichiban Shibori (Draft)",
+        "category": "Beer",
+        "flavors": [
+            "麦",
+            "ほのかな甘み",
+            "すっきり",
+            "軽い苦味",
+            "爽やか"
+        ],
+        "flavors_en": [
+            "Malty",
+            "Subtle Sweetness",
+            "Clean",
+            "Mild Bitterness",
+            "Refreshing"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": true,
+        "desc": "麦の旨みとすっきりした後味が楽しめる、王道の一杯。最初の乾杯にもぴったり。",
+        "desc_en": "A classic draft with rich malt flavor and a clean finish. Perfect for the first toast of the night.",
+        "detail": "厳選された麦の旨みを最大限に引き出した「一番搾り製法」による、雑味のないクリアな味わい。軽やかな飲み口とほどよい苦味で、どんな料理にも合わせやすいバランスの良さが魅力。",
+        "detail_en": "Made with the “Ichiban Shibori” first-press method, which draws out the best of carefully selected malt for a clean, pure taste. Light on the palate with a gentle bitterness, it pairs well with almost any dish."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "アサヒスーパードライ",
+        "tags": [
+            "瓶ビール",
+            "辛口",
+            "定番"
+        ],
+        "tags_en": [
+            "Bottled Beer",
+            "Dry",
+            "Classic"
+        ],
+        "name": "アサヒスーパードライ（中瓶500ml）",
+        "name_en": "Asahi Super Dry (500ml Bottle)",
+        "category": "Beer",
+        "flavors": [
+            "キレ",
+            "ドライ",
+            "シャープ",
+            "苦味",
+            "すっきり"
+        ],
+        "flavors_en": [
+            "Crisp",
+            "Dry",
+            "Sharp",
+            "Bitter",
+            "Clean"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "キレのある飲み口で、シャープに楽しめる辛口ビール。食事にも合わせやすい一杯。",
+        "desc_en": "A crisp, sharp, dry beer. Easy to pair with food.",
+        "detail": "キレのある辛口が特徴で、シャープな飲み心地と爽快な後味が魅力。油っこい料理や濃い味付けの料理とも相性が良く、食中酒としても優秀な一杯。",
+        "detail_en": "Known for its crisp dryness, sharp mouthfeel and refreshing finish. It goes well with oily or richly seasoned dishes, making it an excellent beer to drink with a meal."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ハイネケン",
+        "tags": [
+            "海外ビール",
+            "軽め",
+            "おしゃれ"
+        ],
+        "tags_en": [
+            "Imported Beer",
+            "Light",
+            "Stylish"
+        ],
+        "name": "ハイネケン（小瓶300ml）",
+        "name_en": "Heineken (300ml Bottle)",
+        "category": "Beer",
+        "flavors": [
+            "軽やか",
+            "苦味",
+            "爽やか",
+            "ハーブ感",
+            "すっきり"
+        ],
+        "flavors_en": [
+            "Light",
+            "Bitter",
+            "Refreshing",
+            "Herbal",
+            "Clean"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "ほのかな苦みと軽やかな飲み心地が魅力のプレミアムラガー。飲みやすくおしゃれな印象。",
+        "desc_en": "A premium lager with a subtle bitterness and a light, easy feel. Easy-drinking and stylish.",
+        "detail": "独自の酵母によるフルーティーな香りと、軽やかな苦味が特徴。バランスの取れた味わいで、ビール初心者でも飲みやすく、カジュアルなシーンにもぴったり。",
+        "detail_en": "A fruity aroma from its own yeast and a light bitterness. Well balanced and easy to drink even if you rarely drink beer — great for casual occasions."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ハートランドビール",
+        "tags": [
+            "国産",
+            "上品",
+            "飲みやすい"
+        ],
+        "tags_en": [
+            "Japanese",
+            "Elegant",
+            "Easy-drinking"
+        ],
+        "name": "ハートランドビール（小瓶）",
+        "name_en": "Heartland (Small Bottle)",
+        "category": "Beer",
+        "flavors": [
+            "麦",
+            "まろやか",
+            "すっきり",
+            "柔らかい苦味",
+            "バランス"
+        ],
+        "flavors_en": [
+            "Malty",
+            "Mellow",
+            "Clean",
+            "Soft Bitterness",
+            "Balanced"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "やわらかな麦の香りと、すっきりした喉ごし。上品に飲める国産ビール。",
+        "desc_en": "A soft malt aroma and a smooth, clean finish. An elegant Japanese beer.",
+        "detail": "麦のやわらかな旨みと透明感のある味わいが特徴。雑味が少なく、すっきりとした飲み口で、どんな料理とも調和する万能なビール。",
+        "detail_en": "Soft malt flavor and a clear, pure taste. Little off-flavor and a clean mouthfeel make it a versatile beer that goes with any dish."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "バドワイザー（小瓶）",
+        "tags": [
+            "海外ビール",
+            "軽め",
+            "カジュアル"
+        ],
+        "tags_en": [
+            "Imported Beer",
+            "Light",
+            "Casual"
+        ],
+        "name": "バドワイザー（小瓶）",
+        "name_en": "Budweiser (Small Bottle)",
+        "category": "Beer",
+        "flavors": [
+            "軽い",
+            "すっきり",
+            "穀物感",
+            "ほんのり甘み",
+            "爽快"
+        ],
+        "flavors_en": [
+            "Light",
+            "Clean",
+            "Grainy",
+            "Subtle Sweetness",
+            "Refreshing"
+        ],
+        "alcohol": 2,
+        "display": true,
+        "show_in_all": false,
+        "desc": "軽快で爽やかな飲み口が特徴。重すぎず、ラフに楽しみたいときにちょうどいい一杯。",
+        "desc_en": "Light and refreshing. Not too heavy — just right when you want something easygoing.",
+        "detail": "軽快でクリーンな飲み口が特徴のアメリカンラガー。苦味が控えめで、ラフに楽しめる飲みやすさが魅力。長時間の飲みでも疲れにくい一杯。",
+        "detail_en": "An American lager with a light, clean taste. Low in bitterness and easy to drink, it won’t tire you out over a long night."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ギネス",
+        "tags": [
+            "黒ビール",
+            "濃厚",
+            "大人向け"
+        ],
+        "tags_en": [
+            "Stout",
+            "Rich",
+            "Grown-up"
+        ],
+        "name": "ギネス（サージャー350ml）",
+        "name_en": "Guinness (Surger, 350ml)",
+        "category": "Beer",
+        "flavors": [
+            "ロースト",
+            "コーヒー",
+            "ビター",
+            "濃厚",
+            "クリーミー"
+        ],
+        "flavors_en": [
+            "Roasted",
+            "Coffee",
+            "Bitter",
+            "Rich",
+            "Creamy"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "クリーミーな泡とロースト感のある深いコク。ゆっくり味わいたい黒ビール。",
+        "desc_en": "A creamy head and deep, roasty richness. A stout to sip slowly.",
+        "detail": "ローストされた麦芽によるコーヒーのような香ばしさと、クリーミーな泡立ちが特徴。濃厚ながらも後味はなめらかで、ゆっくりと味わいたい一杯。",
+        "detail_en": "Coffee-like roasted malt aroma and a creamy head. Rich yet smooth on the finish — one to take your time with."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_wtd9hrwtd9hrwtd9-e1774391897232.png",
+        "alt": "キリンウイスキー 陸",
+        "tags": [
+            "国産",
+            "定番",
+            "飲みやすい"
+        ],
+        "tags_en": [
+            "Japanese",
+            "Classic",
+            "Easy-drinking"
+        ],
+        "name": "キリンウイスキー陸",
+        "name_en": "Kirin Whisky Riku",
+        "category": "Whisky",
+        "flavors": [
+            "バニラ",
+            "甘み",
+            "樽香",
+            "まろやか",
+            "バランス"
+        ],
+        "flavors_en": [
+            "Vanilla",
+            "Sweet",
+            "Oaky",
+            "Mellow",
+            "Balanced"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": true,
+        "desc": "クセが少なく飲みやすい万能ウイスキー。",
+        "desc_en": "An easy-drinking, all-round whisky without strong quirks.",
+        "detail": "やわらかな甘みと軽やかな飲み口で、ハイボールにもロックにも合うバランスの良い一本。",
+        "detail_en": "Soft sweetness and a light mouthfeel. Well balanced, it works both as a highball and on the rocks."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_grf7xjgrf7xjgrf7-e1774391840968.png",
+        "alt": "I.W.ハーパー",
+        "tags": [
+            "甘み",
+            "フルーティー",
+            "バニラ",
+            "軽やか",
+            "なめらか"
+        ],
+        "tags_en": [
+            "Sweet",
+            "Fruity",
+            "Vanilla",
+            "Light",
+            "Smooth"
+        ],
+        "name": "I.W.ハーパー",
+        "name_en": "I.W. Harper",
+        "category": "Whisky",
+        "flavors": [
+            "甘み",
+            "フルーティー",
+            "バニラ",
+            "軽やか",
+            "なめらか"
+        ],
+        "flavors_en": [
+            "Sweet",
+            "Fruity",
+            "Vanilla",
+            "Light",
+            "Smooth"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "華やかな香りとやさしい甘みで、バーボンらしさを軽やかに楽しめる一杯。",
+        "desc_en": "A light take on bourbon, with a bright aroma and gentle sweetness.",
+        "detail": "バーボンらしい甘みを感じつつも、重たすぎず軽やかな飲み心地が魅力。バニラや果実を思わせる華やかな香りがふんわり広がり、ロックでもハイボールでも飲みやすい一本です。ウイスキー初心者にも人気があります。",
+        "detail_en": "Classic bourbon sweetness without the heaviness. Bright notes of vanilla and fruit open up softly, and it is easy to drink on the rocks or as a highball. Popular with whisky beginners."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_7juhb47juhb47juh-e1774391807602.png",
+        "alt": "メーカーズマーク",
+        "tags": [
+            "甘め",
+            "定番",
+            "人気"
+        ],
+        "tags_en": [
+            "Sweet",
+            "Classic",
+            "Popular"
+        ],
+        "name": "メーカーズマーク",
+        "name_en": "Maker’s Mark",
+        "category": "Whisky",
+        "flavors": [
+            "バニラ",
+            "キャラメル",
+            "甘み",
+            "まろやか",
+            "コク"
+        ],
+        "flavors_en": [
+            "Vanilla",
+            "Caramel",
+            "Sweet",
+            "Mellow",
+            "Rich"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "やわらかな甘みとまろやかさが広がる、人気のバーボンです。",
+        "desc_en": "A popular bourbon with soft sweetness and a mellow character.",
+        "detail": "小麦由来のやわらかな口当たりが特徴で、バニラやキャラメルのような甘い香りとコクを楽しめるバーボン。刺激が強すぎず、丸みのある味わいなので、しっかりした香りと飲みやすさの両方を求める方におすすめです。",
+        "detail_en": "A soft mouthfeel from wheat, with sweet vanilla and caramel aromas and good depth. Rounded and not too harsh — for those who want both full flavor and easy drinking."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/drink02-e1774310596894.png",
+        "alt": "ワイルドターキー",
+        "tags": [
+            "強め",
+            "バーボン",
+            "飲みごたえ"
+        ],
+        "tags_en": [
+            "Strong",
+            "Bourbon",
+            "Full-bodied"
+        ],
+        "name": "ワイルドターキー",
+        "name_en": "Wild Turkey",
+        "category": "Whisky",
+        "flavors": [
+            "スパイシー",
+            "樽香",
+            "力強い",
+            "コク",
+            "ビター"
+        ],
+        "flavors_en": [
+            "Spicy",
+            "Oaky",
+            "Bold",
+            "Rich",
+            "Bitter"
+        ],
+        "alcohol": 5,
+        "display": true,
+        "show_in_all": false,
+        "desc": "力強い香りと飲みごたえが魅力。しっかりした一杯を求める方に。",
+        "desc_en": "A bold aroma and plenty of body. For those who want a solid drink.",
+        "detail": "樽の香りとスパイシーなニュアンスがしっかり感じられる、力強いバーボン。ひと口目から存在感があり、コクのある余韻が長く続きます。甘めのバーボンでは物足りない、飲みごたえ重視の方におすすめです。",
+        "detail_en": "A bold bourbon with clear oak and spicy notes. It makes itself known from the first sip, and the rich finish lingers. Recommended if sweeter bourbons feel too light for you."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_2o6xz62o6xz62o6x-e1774391708696.png",
+        "alt": "ジョニー・ウォーカー・ブラック",
+        "tags": [
+            "スモーキー",
+            "スコッチ",
+            "定番"
+        ],
+        "tags_en": [
+            "Smoky",
+            "Scotch",
+            "Classic"
+        ],
+        "name": "ジョニー・ウォーカー・ブラック",
+        "name_en": "Johnnie Walker Black Label",
+        "category": "Whisky",
+        "flavors": [
+            "スモーキー",
+            "ビター",
+            "樽香",
+            "コク",
+            "深み"
+        ],
+        "flavors_en": [
+            "Smoky",
+            "Bitter",
+            "Oaky",
+            "Rich",
+            "Deep"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "ほどよいスモーキーさと深みのあるコクを楽しめる、王道スコッチ。",
+        "desc_en": "A classic Scotch with gentle smoke and deep richness.",
+        "detail": "複数のモルトとグレーンをブレンドすることで生まれる、奥行きのある味わいが特徴。スモーキーさはしっかりありつつも強すぎず、苦味や樽香とのバランスが良いので、スコッチらしさを気軽に楽しみたい方にもぴったりです。",
+        "detail_en": "A blend of malt and grain whiskies with real depth. Clearly smoky but never overpowering, and well balanced with bitterness and oak — an easy way into Scotch."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/drink06-e1774310567208.png",
+        "alt": "マッカラン 12年",
+        "tags": [
+            "高級感",
+            "上品",
+            "ご褒美"
+        ],
+        "tags_en": [
+            "Luxurious",
+            "Elegant",
+            "Treat"
+        ],
+        "name": "マッカラン 12年",
+        "name_en": "The Macallan 12 Years Old",
+        "category": "Whisky",
+        "flavors": [
+            "ドライフルーツ",
+            "甘み",
+            "樽香",
+            "リッチ",
+            "華やか"
+        ],
+        "flavors_en": [
+            "Dried Fruit",
+            "Sweet",
+            "Oaky",
+            "Rich",
+            "Bright"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "華やかな香りと奥行きのある甘み。贅沢気分で味わいたい一杯です。",
+        "desc_en": "A bright aroma and deep sweetness. A drink for treating yourself.",
+        "detail": "シェリー樽熟成由来の華やかな香りと、ドライフルーツのような上品な甘みが魅力のシングルモルト。口に含むとリッチなコクが広がり、余韻まで美しく続きます。特別感のある一杯を楽しみたい時におすすめです。",
+        "detail_en": "A single malt with a bright aroma from sherry cask aging and an elegant, dried-fruit sweetness. Rich on the palate with a beautiful, lasting finish. Recommended when you want something special."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_1hi7441hi7441hi7-e1774391731863.png",
+        "alt": "アードベッグ 10年",
+        "tags": [
+            "アイラ",
+            "個性派",
+            "上級者向け"
+        ],
+        "tags_en": [
+            "Islay",
+            "Distinctive",
+            "For Connoisseurs"
+        ],
+        "name": "アードベッグ 10年",
+        "name_en": "Ardbeg 10 Years Old",
+        "category": "Whisky",
+        "flavors": [
+            "強いスモーキー",
+            "ピート",
+            "塩気",
+            "重厚",
+            "個性的"
+        ],
+        "flavors_en": [
+            "Heavy Smoke",
+            "Peat",
+            "Salty",
+            "Full-bodied",
+            "Distinctive"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "強烈なスモーキーさと個性が際立つ、クセになるアイラモルト。",
+        "desc_en": "An addictive Islay malt with intense smoke and real character.",
+        "detail": "ひと口で印象に残る、圧倒的なピート香とスモーキーさが特徴のアイラモルト。潮っぽさや重厚なニュアンスも感じられ、個性はかなり強め。ハマる人はとことんハマる、通好みの一本です。",
+        "detail_en": "An Islay malt with overwhelming peat and smoke that you won’t forget after one sip. Briny and full-bodied, with a very strong character — those who love it, really love it."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_4py5gq4py5gq4py5-e1774391758658.png",
+        "alt": "キリン シングルグレーン ジャパニーズウイスキー 富士",
+        "tags": [
+            "ジャパニーズ",
+            "上品",
+            "バランス"
+        ],
+        "tags_en": [
+            "Japanese",
+            "Elegant",
+            "Balanced"
+        ],
+        "name": "キリン シングルグレーン ジャパニーズウイスキー 富士",
+        "name_en": "Kirin Single Grain Japanese Whisky Fuji",
+        "category": "Whisky",
+        "flavors": [
+            "フルーティー",
+            "甘み",
+            "なめらか",
+            "上品",
+            "芳醇"
+        ],
+        "flavors_en": [
+            "Fruity",
+            "Sweet",
+            "Smooth",
+            "Elegant",
+            "Rich Aroma"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "繊細な甘みと上品な香りを楽しめる、洗練されたジャパニーズウイスキー。",
+        "desc_en": "A refined Japanese whisky with delicate sweetness and an elegant aroma.",
+        "detail": "きめ細やかな口当たりと、フルーティーな香り、やわらかな甘みが魅力のシングルグレーン。主張しすぎず、それでいてしっかり美味しい、上品なまとまりが特徴です。穏やかながら満足感のある一杯を求める方におすすめです。",
+        "detail_en": "A single grain whisky with a fine, smooth texture, a fruity aroma and soft sweetness. Understated yet truly delicious. For those who want something calm but satisfying."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ジャスミンハイ",
+        "tags": [
+            "香り系",
+            "女性人気",
+            "軽やか"
+        ],
+        "tags_en": [
+            "Aromatic",
+            "Popular with Women",
+            "Light"
+        ],
+        "name": "ジャスミンハイ",
+        "name_en": "Jasmine Highball",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "華やか",
+            "香り高い",
+            "軽やか",
+            "すっきり",
+            "やさしい"
+        ],
+        "flavors_en": [
+            "Floral",
+            "Fragrant",
+            "Light",
+            "Clean",
+            "Gentle"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "ジャスミンの華やかな香りがふわっと広がる、軽やかな一杯。",
+        "desc_en": "A light drink with a soft, floral jasmine aroma.",
+        "detail": "口に含んだ瞬間に広がるジャスミンの華やかな香りが魅力。後味はすっきりしていて重たさがなく、リラックスしながら飲める一杯です。香りを楽しみたい方や、軽めのお酒を選びたい方におすすめです。",
+        "detail_en": "The floral aroma of jasmine opens up the moment you sip. Clean and light on the finish — a relaxing drink. For those who enjoy aroma or want something lighter."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "そば茶ハイ",
+        "tags": [
+            "和風",
+            "香ばしい",
+            "個性派"
+        ],
+        "tags_en": [
+            "Japanese-style",
+            "Toasty",
+            "Distinctive"
+        ],
+        "name": "そば茶ハイ",
+        "name_en": "Buckwheat Tea Highball (Sobacha-hai)",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "香ばしい",
+            "ナッツ感",
+            "やさしい",
+            "すっきり",
+            "和の風味"
+        ],
+        "flavors_en": [
+            "Toasty",
+            "Nutty",
+            "Gentle",
+            "Clean",
+            "Japanese Flavor"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "香ばしいそば茶の風味が心地よい、和のニュアンスを楽しめる一杯。",
+        "desc_en": "A drink with a pleasant toasted buckwheat tea flavor and a Japanese touch.",
+        "detail": "そば茶ならではの香ばしさがふんわり広がる、やさしい味わいの一杯。派手さはないけれど、じんわり美味しく、食後や落ち着いた時間にもよく合います。少し珍しいものを飲みたい方にもぴったりです。",
+        "detail_en": "A gentle drink with the toasty aroma of buckwheat tea. Not flashy, but quietly delicious — good after a meal or for a calm moment. Perfect if you want something a little unusual."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "紅茶ハイ",
+        "tags": [
+            "飲みやすい",
+            "軽め",
+            "やさしい"
+        ],
+        "tags_en": [
+            "Easy-drinking",
+            "Light",
+            "Gentle"
+        ],
+        "name": "紅茶ハイ",
+        "name_en": "Black Tea Highball",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "紅茶の香り",
+            "ほのかな甘み",
+            "軽やか",
+            "すっきり",
+            "やさしい"
+        ],
+        "flavors_en": [
+            "Black Tea Aroma",
+            "Subtle Sweetness",
+            "Light",
+            "Clean",
+            "Gentle"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "紅茶のやさしい香りと軽やかな飲み口で、すっと楽しめる一杯です。",
+        "desc_en": "An easy drink with a gentle black tea aroma and a light feel.",
+        "detail": "紅茶のやわらかな香りがふわっと広がる、親しみやすいお茶割り。甘すぎず、すっきりとした後味で、お酒が強すぎるものが苦手な方にもおすすめ。食前にも食後にも合わせやすい、軽やかな一杯です。",
+        "detail_en": "A friendly tea-based drink with a soft black tea aroma. Not too sweet, with a clean finish — good if you don’t like strong drinks. Easy to enjoy before or after a meal."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "自家製コーヒー焼酎ハイ",
+        "tags": [
+            "大人向け",
+            "個性派",
+            "香ばしい"
+        ],
+        "tags_en": [
+            "Grown-up",
+            "Distinctive",
+            "Toasty"
+        ],
+        "name": "自家製コーヒー焼酎ハイ",
+        "name_en": "House-made Coffee Shochu Highball",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "コーヒー",
+            "ビター",
+            "香ばしい",
+            "深み",
+            "余韻"
+        ],
+        "flavors_en": [
+            "Coffee",
+            "Bitter",
+            "Toasty",
+            "Deep",
+            "Long Finish"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "コーヒーの香ばしさとほろ苦さが広がる、大人っぽい個性派の一杯。",
+        "desc_en": "A grown-up, distinctive drink with roasted coffee aroma and gentle bitterness.",
+        "detail": "自家製ならではの香り立ちが楽しめる、個性派の焼酎ハイ。コーヒーの香ばしさとほろ苦さがしっかり感じられ、甘くない落ち着いた味わいにまとまっています。食後の一杯や、ゆっくり語りたい夜にもおすすめです。",
+        "detail_en": "A distinctive shochu highball with an aroma only house-made can give. Roasted coffee and a pleasant bitterness come through clearly, in a calm, unsweetened drink. Recommended after dinner or on a night for long conversations."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "トマトハイ",
+        "tags": [
+            "さっぱり",
+            "ヘルシー感",
+            "変わり種"
+        ],
+        "tags_en": [
+            "Refreshing",
+            "Light & Healthy",
+            "Something Different"
+        ],
+        "name": "トマトハイ",
+        "name_en": "Tomato Highball",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "酸味",
+            "さっぱり",
+            "軽い甘み",
+            "フレッシュ",
+            "野菜感"
+        ],
+        "flavors_en": [
+            "Tart",
+            "Refreshing",
+            "Lightly Sweet",
+            "Fresh",
+            "Vegetal"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "トマトの爽やかな酸味で、すっきり飲める変わり種の一杯。",
+        "desc_en": "Something different: refreshing tomato tartness and an easy, clean taste.",
+        "detail": "トマトのやさしい甘みと酸味がほどよく感じられる、さっぱり系の一杯。後味は軽く、思ったよりも飲みやすいのが魅力です。ビールやレモンサワーとは違う、少し気分を変えたい時にもおすすめです。",
+        "detail_en": "A refreshing drink with the gentle sweetness and tartness of tomato. Light on the finish and easier to drink than you might expect. Try it when you want a change from beer or lemon sour."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "マンゴーパインハイ",
+        "tags": [
+            "甘め",
+            "トロピカル",
+            "華やか"
+        ],
+        "tags_en": [
+            "Sweet",
+            "Tropical",
+            "Bright"
+        ],
+        "name": "マンゴーパインハイ",
+        "name_en": "Mango Pineapple Highball",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "甘み",
+            "トロピカル",
+            "フルーティー",
+            "ジューシー",
+            "華やか"
+        ],
+        "flavors_en": [
+            "Sweet",
+            "Tropical",
+            "Fruity",
+            "Juicy",
+            "Bright"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "南国フルーツの甘みが広がる、気分まで明るくなるトロピカルな一杯。",
+        "desc_en": "A tropical drink full of sweet fruit that lifts your mood.",
+        "detail": "マンゴーとパインの華やかな果実感が広がる、フルーティーなサワー。甘みはしっかり感じつつ、重たすぎず飲みやすいバランスにまとまっています。明るい気分で楽しみたい時や、甘めのお酒が好きな方にぴったりです。",
+        "detail_en": "A fruity sour bursting with mango and pineapple. Clearly sweet, yet balanced so it’s not too heavy. Perfect for a cheerful mood or if you like sweeter drinks."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047046-e1774394694764.jpg",
+        "alt": "黒霧島",
+        "tags": [
+            "芋焼酎",
+            "定番",
+            "まろやか"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Classic",
+            "Mellow"
+        ],
+        "name": "黒霧島",
+        "name_en": "Kuro Kirishima",
+        "category": "Shochu",
+        "flavors": [
+            "芋",
+            "コク",
+            "甘み",
+            "まろやか",
+            "バランス"
+        ],
+        "flavors_en": [
+            "Sweet Potato",
+            "Rich",
+            "Sweet",
+            "Mellow",
+            "Balanced"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": true,
+        "desc": "コクと甘みのバランスが良い、定番の芋焼酎。",
+        "desc_en": "A classic sweet potato shochu with rich flavor and smooth balance.",
+        "detail": "黒麹仕込みによる深いコクと、やわらかな甘みが特徴の芋焼酎。クセが強すぎず、飲みやすさと飲みごたえを兼ね備えた一本で、ロック・水割り・お湯割りなど幅広く楽しめます。",
+        "detail_en": "Kuro Kirishima is a well-balanced sweet potato shochu with rich depth and gentle sweetness. Smooth and versatile, it can be enjoyed in various styles such as on the rocks or with hot water."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "レモンサワー",
+        "tags": [
+            "定番",
+            "人気",
+            "さっぱり"
+        ],
+        "tags_en": [
+            "Classic",
+            "Popular",
+            "Refreshing"
+        ],
+        "name": "レモンサワー",
+        "name_en": "Lemon Sour",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "酸味",
+            "爽やか",
+            "すっきり",
+            "軽い苦味",
+            "フレッシュ"
+        ],
+        "flavors_en": [
+            "Tart",
+            "Refreshing",
+            "Clean",
+            "Light Bitterness",
+            "Fresh"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": true,
+        "desc": "爽やかな酸味とすっきり感で、迷ったらこれの定番サワー。",
+        "desc_en": "Bright tartness and a clean finish — the classic sour when you can’t decide.",
+        "detail": "ほどよい酸味と軽快な飲み口で、どんなシーンでも選びやすい王道サワー。食事にも合わせやすく、最初の一杯にも途中の一杯にもぴったり。さっぱりしたお酒が好きな方には間違いない定番です。",
+        "detail_en": "The classic sour, with just the right tartness and an easy feel — a safe pick for any occasion. Goes well with food, and works as a first drink or any time after. A sure choice if you like something refreshing."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "生レモンサワー",
+        "tags": [
+            "フレッシュ",
+            "柑橘",
+            "人気"
+        ],
+        "tags_en": [
+            "Fresh",
+            "Citrus",
+            "Popular"
+        ],
+        "name": "生レモンサワー",
+        "name_en": "Fresh Lemon Sour",
+        "category": "Chu-Hi/Sour",
+        "flavors": [
+            "フレッシュ",
+            "強めの酸味",
+            "柑橘",
+            "爽やか",
+            "みずみずしい"
+        ],
+        "flavors_en": [
+            "Fresh",
+            "Very Tart",
+            "Citrus",
+            "Refreshing",
+            "Juicy"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "生レモンならではの香りと酸味をしっかり味わえる、爽快感ある一杯。",
+        "desc_en": "A refreshing drink full of the aroma and tartness of fresh lemon.",
+        "detail": "しぼりたてを思わせるような、みずみずしいレモンの香りと酸味が魅力。通常のレモンサワーよりもフレッシュ感が強く、柑橘好きにはたまらない一杯です。キリッと飲みたい気分の時におすすめです。",
+        "detail_en": "Vivid lemon aroma and tartness, like it was just squeezed. Fresher than a regular lemon sour — irresistible for citrus lovers. Recommended when you want something crisp."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "フェウド・アランチョシラー",
+        "tags": [
+            "赤ワイン",
+            "果実味",
+            "飲みやすい"
+        ],
+        "tags_en": [
+            "Red Wine",
+            "Fruity",
+            "Easy-drinking"
+        ],
+        "name": "フェウド・アランチョシラー",
+        "name_en": "Feudo Arancio Syrah",
+        "category": "Wine",
+        "flavors": [
+            "ベリー",
+            "スパイス",
+            "コク",
+            "まろやか",
+            "果実味"
+        ],
+        "flavors_en": [
+            "Berry",
+            "Spice",
+            "Rich",
+            "Mellow",
+            "Fruity"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": true,
+        "desc": "果実味とスパイス感のバランスが心地よい、親しみやすい赤ワインです。",
+        "desc_en": "A friendly red wine with balanced berry fruit and gentle spice.",
+        "detail": "シラーらしい黒系果実のふくらみと、やわらかなスパイス感が楽しめる赤ワイン。渋みは強すぎず、口当たりもなめらかで飲みやすいのが魅力です。赤ワインを気軽に楽しみたい方にもおすすめしやすい一本です。",
+        "detail_en": "This Syrah offers ripe dark fruit, gentle spice, and a smooth texture. It has enough richness to feel satisfying, while remaining approachable and easy to enjoy for a wide range of guests."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "バルディビエソ カベルネ・ソーヴィニヨン",
+        "tags": [
+            "赤ワイン",
+            "しっかりめ",
+            "定番"
+        ],
+        "tags_en": [
+            "Red Wine",
+            "Full-bodied",
+            "Classic"
+        ],
+        "name": "バルディビエソ カベルネ・ソーヴィニヨン",
+        "name_en": "Valdivieso Cabernet Sauvignon",
+        "category": "Wine",
+        "flavors": [
+            "カシス",
+            "渋み",
+            "コク",
+            "スパイス",
+            "力強い"
+        ],
+        "flavors_en": [
+            "Cassis",
+            "Tannic",
+            "Rich",
+            "Spicy",
+            "Bold"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "しっかりした果実味とほどよい渋みを楽しめる、王道タイプの赤ワイン",
+        "desc_en": "A classic red wine with firm fruit, structure, and balanced tannins.",
+        "detail": "カベルネ・ソーヴィニヨンらしい濃い果実味と、ほどよい渋みが特徴の赤ワイン。飲みごたえがありながらも重たすぎません。赤ワインらしい満足感を求める方にぴったりです。",
+        "detail_en": "A red with the deep fruit and moderate tannins typical of Cabernet Sauvignon. Satisfying without being too heavy. Perfect if you want a proper glass of red."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047049-e1774394517382.jpg",
+        "alt": "赤霧島",
+        "tags": [
+            "芋焼酎",
+            "フルーティー",
+            "人気"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Fruity",
+            "Popular"
+        ],
+        "name": "赤霧島",
+        "name_en": "Aka Kirishima",
+        "category": "Shochu",
+        "flavors": [
+            "フルーティー",
+            "甘み",
+            "芋",
+            "華やか",
+            "なめらか"
+        ],
+        "flavors_en": [
+            "Fruity",
+            "Sweet",
+            "Sweet Potato",
+            "Bright",
+            "Smooth"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "華やかな香りとフルーティーな甘みが魅力の芋焼酎。",
+        "desc_en": "A fruity and aromatic sweet potato shochu with smooth sweetness.",
+        "detail": "紫芋由来の華やかな香りと、果実のような甘みが特徴。芋焼酎の中でも軽やかで飲みやすく、焼酎初心者にもおすすめしやすい一本です。",
+        "detail_en": "Aka Kirishima is known for its fruity aroma and soft sweetness derived from purple sweet potatoes. Lighter and more approachable than typical shochu, it is a great introduction to the category."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047048-e1774394502902.jpg",
+        "alt": "小鶴",
+        "tags": [
+            "芋焼酎",
+            "すっきり",
+            "飲みやすい"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Clean",
+            "Easy-drinking"
+        ],
+        "name": "小鶴",
+        "name_en": "Kozuru",
+        "category": "Shochu",
+        "flavors": [
+            "芋",
+            "すっきり",
+            "軽やか",
+            "やさしい",
+            "バランス"
+        ],
+        "flavors_en": [
+            "Sweet Potato",
+            "Clean",
+            "Light",
+            "Gentle",
+            "Balanced"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "すっきりとした飲み口で、気軽に楽しめる芋焼酎。",
+        "desc_en": "A light and clean sweet potato shochu, easy to enjoy.",
+        "detail": "芋の風味を感じながらも、重たすぎないすっきりした仕上がりが特徴。クセが少なく、食事にも合わせやすいため、日常的に楽しみやすい一本です。",
+        "detail_en": "Kozuru offers a clean and light expression of sweet potato shochu. Smooth and easy to pair with food, it is ideal for casual and everyday drinking."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047044-e1774394397116.jpg",
+        "alt": "魔王",
+        "tags": [
+            "芋焼酎",
+            "高級",
+            "フルーティー"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Premium",
+            "Fruity"
+        ],
+        "name": "魔王",
+        "name_en": "Maou",
+        "category": "Shochu",
+        "flavors": [
+            "フルーティー",
+            "芋",
+            "甘み",
+            "華やか",
+            "上品"
+        ],
+        "flavors_en": [
+            "Fruity",
+            "Sweet Potato",
+            "Sweet",
+            "Bright",
+            "Elegant"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "華やかで上品な味わいが特徴のプレミアム芋焼酎。",
+        "desc_en": "A premium shochu known for its elegant and fruity character.",
+        "detail": "フルーティーで香り高く、芋焼酎とは思えないほど軽やかで上品な味わい。クセが少なく、焼酎が苦手な方でも飲みやすい一本として人気があります。特別な一杯としてもおすすめです。",
+        "detail_en": "Maou is a premium shochu celebrated for its refined aroma and surprisingly light, fruity character. Smooth and elegant, it is often enjoyed even by those who are not usually fans of shochu."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047047-e1774394741942.jpg",
+        "alt": "兼八",
+        "tags": [
+            "麦焼酎",
+            "香ばしい",
+            "個性派"
+        ],
+        "tags_en": [
+            "Mugi Shochu",
+            "Toasty",
+            "Distinctive"
+        ],
+        "name": "兼八",
+        "name_en": "Kanehachi",
+        "category": "Shochu",
+        "flavors": [
+            "麦",
+            "香ばしい",
+            "ナッツ感",
+            "コク",
+            "深み"
+        ],
+        "flavors_en": [
+            "Barley",
+            "Roasted",
+            "Nutty",
+            "Rich",
+            "Deep"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "香ばしい麦の風味が際立つ、個性派の麦焼酎。",
+        "desc_en": "A distinctive barley shochu with roasted, nutty depth.",
+        "detail": "まるで焙煎した穀物のような香ばしさが特徴の麦焼酎。しっかりとしたコクと深みがあり、一般的な麦焼酎とは一線を画す個性派。香りを楽しみながらゆっくり飲みたい方におすすめです。",
+        "detail_en": "Kanehachi is famous for its roasted barley aroma, often compared to nuts or toasted grains. Rich and distinctive, it offers a unique depth that stands out among barley shochu."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047050-e1774394624763.jpg",
+        "alt": "宝山",
+        "tags": [
+            "芋焼酎",
+            "バランス",
+            "上品"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Balanced",
+            "Elegant"
+        ],
+        "name": "宝山",
+        "name_en": "Hozan",
+        "category": "Shochu",
+        "flavors": [
+            "芋",
+            "甘み",
+            "まろやか",
+            "上品",
+            "バランス"
+        ],
+        "flavors_en": [
+            "Sweet Potato",
+            "Sweet",
+            "Smooth",
+            "Elegant",
+            "Balanced"
+        ],
+        "alcohol": 4,
+        "display": true,
+        "show_in_all": false,
+        "desc": "上品な甘みとバランスの良さが魅力の芋焼酎。",
+        "desc_en": "A refined sweet potato shochu with smooth sweetness and balance.",
+        "detail": "芋のやさしい甘みと、なめらかな口当たりが特徴。主張しすぎず、食事とも合わせやすいバランス型の一本。落ち着いて楽しみたい時にぴったりです。",
+        "detail_en": "Hozan offers gentle sweet potato sweetness and a smooth, elegant profile. Balanced and not overpowering, it pairs well with food and suits a relaxed drink."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/S__89047045-e1774394432308.jpg",
+        "alt": "濁り銀",
+        "tags": [
+            "芋焼酎",
+            "濃厚",
+            "個性派"
+        ],
+        "tags_en": [
+            "Imo Shochu",
+            "Rich",
+            "Distinctive"
+        ],
+        "name": "濁り銀",
+        "name_en": "Nigorigin",
+        "category": "Shochu",
+        "flavors": [
+            "芋",
+            "濃厚",
+            "甘み",
+            "コク",
+            "重厚"
+        ],
+        "flavors_en": [
+            "Sweet Potato",
+            "Rich",
+            "Sweet",
+            "Full-bodied",
+            "Intense"
+        ],
+        "alcohol": 5,
+        "display": true,
+        "show_in_all": false,
+        "desc": "濃厚でコクのある味わいが楽しめる、飲みごたえのある芋焼酎。",
+        "desc_en": "A rich and full-bodied shochu with deep sweet potato character.",
+        "detail": "にごり由来のしっかりとした旨みと、芋の濃厚な風味が特徴。重厚感のある飲み口で、焼酎好きにはたまらない一本。しっかりした味を楽しみたい時におすすめです。",
+        "detail_en": "Nigorigin has the solid umami of an unfiltered (nigori) shochu and a rich sweet potato flavor. Full-bodied and powerful — a treat for shochu lovers who want bold flavor."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ウーロン茶",
+        "tags": [],
+        "tags_en": [],
+        "name": "ウーロン茶",
+        "name_en": "Oolong Tea",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "オレンジ",
+        "tags": [],
+        "tags_en": [],
+        "name": "オレンジ",
+        "name_en": "Orange Juice",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "コーラ",
+        "tags": [],
+        "tags_en": [],
+        "name": "コーラ",
+        "name_en": "Cola",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ジャスミン茶",
+        "tags": [],
+        "tags_en": [],
+        "name": "ジャスミン茶",
+        "name_en": "Jasmine Tea",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "グレープフルーツ",
+        "tags": [],
+        "tags_en": [],
+        "name": "グレープフルーツ",
+        "name_en": "Grapefruit Juice",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "マンゴー",
+        "tags": [],
+        "tags_en": [],
+        "name": "マンゴー",
+        "name_en": "Mango Juice",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "紅茶",
+        "tags": [],
+        "tags_en": [],
+        "name": "紅茶",
+        "name_en": "Black Tea",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "そば茶",
+        "tags": [],
+        "tags_en": [],
+        "name": "そば茶",
+        "name_en": "Buckwheat Tea (Sobacha)",
+        "category": "Soft Drink",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 0,
+        "display": true,
+        "show_in_all": false,
+        "desc": "",
+        "desc_en": "",
+        "detail": "",
+        "detail_en": ""
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "エヴォディア",
+        "tags": [
+            "赤ワイン",
+            "ジューシー",
+            "個性派"
+        ],
+        "tags_en": [
+            "Red Wine",
+            "Juicy",
+            "Distinctive"
+        ],
+        "name": "エヴォディア",
+        "name_en": "Evodia",
+        "category": "Wine",
+        "flavors": [
+            "熟した果実",
+            "ジューシー",
+            "スパイス",
+            "やわらかい渋み"
+        ],
+        "flavors_en": [
+            "Ripe Fruit",
+            "Juicy",
+            "Spicy",
+            "Soft Tannins"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "熟した果実のジューシーさが印象的な、飲みごたえのある赤ワインです。",
+        "desc_en": "A juicy and expressive red wine with ripe fruit and satisfying depth.",
+        "detail": "果実の凝縮感をしっかり感じられる、ふくよかな味わいの赤ワイン。ボリュームはありつつも渋みはやわらかく、飲みにくさは少なめ。赤ワインの華やかさと飲みごたえをどちらも楽しみたい方におすすめです。",
+        "detail_en": "Evodia is known for its ripe, concentrated fruit, juicy body and soft tannins. Full yet easy to drink — for those who want both bright fruit and satisfying body in a red."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_vzt8oxvzt8oxvzt8-e1774310692950.png",
+        "alt": "カクテル",
+        "tags": [
+            "オーダーメイド",
+            "特別感",
+            "好みに合わせる"
+        ],
+        "tags_en": [
+            "Made to Order",
+            "Special",
+            "Your Style"
+        ],
+        "name": "カクテル（お客様のご要望に合わせて）",
+        "name_en": "Cocktails (Made to Order)",
+        "category": "Special",
+        "flavors": [],
+        "flavors_en": [],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": true,
+        "desc": "気分やお好みに合わせて、一杯ずつお作りします。お気軽にお声がけください。",
+        "desc_en": "Made one at a time to suit your mood and taste. Just ask.",
+        "detail": "その日の気分や、甘め・すっきり・強めなどのお好みに合わせて、一杯ずつ丁寧にお作りします。普段よく飲む味、挑戦してみたい系統、食事に合わせたいなど、ざっくりしたご希望でも大丈夫です。あなただけの一杯をお楽しみください。",
+        "detail_en": "We craft each cocktail to match your mood and preferences—whether you like it sweet, refreshing, or strong.\r\nFeel free to tell us your usual favorites, something you’d like to try, or what you’re having with your drink. Even a rough idea is more than enough.\r\nEnjoy a drink made just for you."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/uploads/2026/03/Gemini_Generated_Image_72vg2m72vg2m72vg-e1774308573768.png",
+        "alt": "テキーラ",
+        "tags": [
+            "定番"
+        ],
+        "tags_en": [
+            "Classic"
+        ],
+        "name": "テキーラ（ショット）",
+        "name_en": "Tequila (Shot)",
+        "category": "Special",
+        "flavors": [
+            "甘い樽香",
+            "まろやか"
+        ],
+        "flavors_en": [
+            "Sweet Oak",
+            "Mellow"
+        ],
+        "alcohol": 5,
+        "display": true,
+        "show_in_all": false,
+        "desc": "一杯で場の空気が変わる、刺激と楽しさのショット。\r\nライムと塩で、クセになる一撃を。",
+        "desc_en": "A shot that changes the mood of the room.\nWith lime and salt — hard to stop at one.",
+        "detail": "テキーラを飲み、ライムをかじる。\r\nその一連の流れが、ただのお酒を“体験”に変えてくれます。\r\n仲間と盛り上がりたいときや、気分を一気に上げたい夜に。一杯で空気を変える、そんなパワーを持った一杯です。",
+        "detail_en": "Drink the tequila, bite the lime.\nThat little ritual turns a drink into an experience.\nFor nights out with friends, or when you want to lift the mood in an instant — one shot can change the whole room."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "パヌール シャルドネ",
+        "tags": [
+            "白ワイン",
+            "すっきり",
+            "定番"
+        ],
+        "tags_en": [
+            "White Wine",
+            "Crisp",
+            "Classic"
+        ],
+        "name": "パヌール シャルドネ",
+        "name_en": "Panul Chardonnay",
+        "category": "Wine",
+        "flavors": [
+            "柑橘",
+            "りんご",
+            "すっきり",
+            "やわらかい酸味",
+            "爽やか"
+        ],
+        "flavors_en": [
+            "Citrus",
+            "Apple",
+            "Clean",
+            "Soft Acidity",
+            "Refreshing"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "やさしい果実味とすっきりした後味が楽しめる、親しみやすい白ワイン。",
+        "desc_en": "A friendly white wine with a gentle fruit flavor and a refreshing aftertaste.",
+        "detail": "シャルドネらしいやわらかな果実味と、軽やかな飲み口が魅力の白ワイン。酸味は穏やかで、きりっとしすぎず飲みやすい仕上がりです。白ワインを気軽に楽しみたい方におすすめです。",
+        "detail_en": "A white with the soft fruit typical of Chardonnay and a light feel. Gentle acidity makes it easy to drink without being too sharp. For those who want to enjoy white wine casually."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "フェウド アランチョ グリッロ",
+        "tags": [
+            "白ワイン",
+            "フルーティー",
+            "爽やか"
+        ],
+        "tags_en": [
+            "White Wine",
+            "Fruity",
+            "Refreshing"
+        ],
+        "name": "フェウド アランチョ グリッロ",
+        "name_en": "Feudo Arancio Grillo",
+        "category": "Wine",
+        "flavors": [
+            "柑橘",
+            "トロピカル",
+            "フレッシュ"
+        ],
+        "flavors_en": [
+            "Citrus",
+            "Tropical",
+            "Fresh"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "柑橘系の爽やかさと果実味が広がる、明るい印象の白ワインです。",
+        "desc_en": "A bright white wine with citrus freshness and lively fruit character.",
+        "detail": "シチリアらしい明るい果実感と、みずみずしい酸味が楽しめる白ワイン。柑橘や南国フルーツを思わせるニュアンスがあり、飲み口は爽快。すっきり飲みたい時や、白ワインらしいフレッシュ感を求める方にぴったりです。",
+        "detail_en": "Grillo from Sicily often shows bright citrus, fresh tropical fruit, and a lively finish. Refreshing and expressive, it is a great option for guests looking for a white wine with vibrancy and clean energy."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "ガンマ オーガニック ソーヴィニヨン・ブラン レセルバ",
+        "tags": [
+            "白ワイン",
+            "香り高い",
+            "すっきり"
+        ],
+        "tags_en": [
+            "White Wine",
+            "Aromatic",
+            "Crisp"
+        ],
+        "name": "ガンマ オーガニック ソーヴィニヨン・ブラン レセルバ",
+        "name_en": "Gamma Organic Sauvignon Blanc Reserva",
+        "category": "Wine",
+        "flavors": [
+            "ハーブ",
+            "柑橘",
+            "キレ",
+            "爽やか"
+        ],
+        "flavors_en": [
+            "Herbs",
+            "Citrus",
+            "Crisp",
+            "Refreshing"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "ハーブ感と柑橘の爽やかさが際立つ、香り豊かな白ワインです。",
+        "desc_en": "Aromatic white wine with a distinctive herbaceous and citrusy freshness.",
+        "detail": "ソーヴィニヨン・ブランらしいハーブの香りと、柑橘系のきりっとした印象が魅力の白ワイン。香りは華やかですが、後味はすっきりしていて重たさは控えめ。シャープで爽快な白ワインが好きな方におすすめです。",
+        "detail_en": "This Sauvignon Blanc Reserva highlights fresh citrus, herbal lift, and a crisp finish. Bright, aromatic, and refreshing, it is ideal for guests who enjoy lively white wines with clarity and freshness."
+    },
+    {
+        "img": "https://barmatsu151.com/wp-content/themes/bar-matsu/assets/images/logo_black.png",
+        "alt": "コロナ・エキストラ",
+        "tags": [
+            "ビール",
+            "海外ビール",
+            "軽め",
+            "爽やか",
+            "人気"
+        ],
+        "tags_en": [
+            "Beer",
+            "Imported Beer",
+            "Light",
+            "Refreshing",
+            "Popular"
+        ],
+        "name": "コロナ・エキストラ",
+        "name_en": "Corona Extra",
+        "category": "Beer",
+        "flavors": [
+            "軽やか",
+            "すっきり",
+            "柑橘",
+            "ほんのり甘み",
+            "爽やか"
+        ],
+        "flavors_en": [
+            "Light",
+            "Crisp",
+            "Citrus",
+            "Slight Sweetness",
+            "Refreshing"
+        ],
+        "alcohol": 3,
+        "display": true,
+        "show_in_all": false,
+        "desc": "軽やかな飲み口と爽やかな後味が特徴の、気軽に楽しめる海外ビール。",
+        "desc_en": "An easygoing imported beer with a light feel and a refreshing finish.",
+        "detail": "すっきりとした軽い飲み口が特徴のメキシコ産ビール。クセが少なく、ゴクゴク飲める爽快感が魅力です。ライムを添えることで、さらに爽やかさが引き立ち、南国気分を感じられる一杯としても人気があります。",
+        "detail_en": "Corona Extra is a light Mexican lager known for its clean, crisp taste and easy drinkability. Often enjoyed with a slice of lime, it becomes even more refreshing, offering a bright and relaxed drinking experience."
+    }
+]

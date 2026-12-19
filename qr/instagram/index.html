@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #fff; }
+</style>
+</head>
+<body>
+<script>
+(function() {
+    var app = 'instagram://user?username=barmatsu151';
+    var web = 'https://www.instagram.com/barmatsu151/';
+    var ua  = navigator.userAgent.toLowerCase();
+
+    if (!/iphone|ipad|android/.test(ua)) {
+        location.replace(web);
+        return;
+    }
+
+    var t = Date.now();
+    location.href = app;
+
+    setTimeout(function() {
+        if (Date.now() - t < 2000) {
+            location.replace(web);
+        }
+    }, 800);
+})();
+</script>
+</body>
+</html>
